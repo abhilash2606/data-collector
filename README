@@ -1,0 +1,35 @@
+# Data Collector - E-commerce Product Scraper 🛍️
+
+This project contains a Python script that scrapes product information (name, price, and description/availability) from an e-commerce website and saves the data into a `products.csv` file.
+
+## 🎯 Project Overview
+
+-   **Technology**: Python
+-   **Libraries**: `requests` (for HTTP requests), `BeautifulSoup` (for HTML parsing), `pandas` (for data handling and CSV export).
+-   **Target Website**: This script is configured to scrape [books.toscrape.com](http://books.toscrape.com/catalogue/category/books/travel_2/index.html), a website designed for web scraping practice.
+
+## ⚙️ Setup and Installation
+
+Follow these steps to set up and run the project on your local machine.
+
+### 1. Prerequisites
+
+Make sure you have **Python 3** installed on your system. You can download it from [python.org](https://www.python.org/).
+
+### 2. Clone the Repository (or Create Project Files)
+
+Create a new folder for your project. Inside that folder, create the `scraper.py`, `requirements.txt`, and `README.md` files and copy the code provided.
+
+### 3. Create a Virtual Environment (Recommended)
+
+It's good practice to create a virtual environment to manage project dependencies.
+
+```bash
+# Create a virtual environment named 'venv'
+python -m venv venv
+
+# Activate the virtual environment
+# On Windows:
+venv\Scripts\activate
+# On macOS/Linux:
+source venv/bin/activate
